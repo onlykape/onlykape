@@ -4,8 +4,8 @@
 
 <div align="center">
   <h1>Hey 👋 What's Up Dawg?</h1>
-  <p><b>Full-Stack Software Engineer & Automation Builder</b></p>
-  <p>Crafting high-performance bots, responsive web applications, and scalable backend services.</p>
+  <p><b>Full-Stack Web Developer & Automation Builder</b></p>
+  <p>Building scalable web apps, bots, and reliable backend systems with practical IT Infra & AppSec.</p>
 
   <p>
     <a href="https://discord.gg/sUhkwWPk6H" target="_blank">
@@ -36,10 +36,9 @@
 
 ## 👋 About Me
 
-- 🔭 Currently building **Cilukbot** (automation, Discord/WhatsApp bots, and web dashboard) along with full-stack web apps.
-- 🛠️ Comfortable across **TypeScript, Python, PHP, Go**, and modern frontend/backend stacks.
-- ⚡ Focused on clean architecture, fast automation pipelines, and reliable self-hosted infrastructure.
-- 📫 Reach me at **krish@wire.my.id** or via WhatsApp/Discord above.
+- 🔭 Building **Full-Stack Web Apps**, **Bots & Automation** ([Cilukbot](https://cilukbot.dpdns.org/))
+- 🛡️ Hands-on in **Backend Architecture, Linux Infra & AppSec**
+- 📫 Contact: **krish@wire.my.id**
 
 ---
 
@@ -47,16 +46,16 @@
 
 <div align="center">
   <p><b>Languages</b></p>
-  <img src="https://skillicons.dev/icons?i=python,js,ts,php,go,lua,java,html,css&perline=9" alt="Languages" />
+  <img src="https://skillicons.dev/icons?i=python,js,ts,php,cpp,cs,html,css&perline=8" alt="Languages" />
 
-  <p><b>Frameworks & Runtime</b></p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,vue,nodejs,express,laravel,vite&perline=7" alt="Frameworks and Runtime" />
+  <p><b>Frameworks & Frontend</b></p>
+  <img src="https://skillicons.dev/icons?i=laravel,nodejs,nextjs,react,vue,tailwind,vite,bootstrap&perline=8" alt="Frameworks and Frontend" />
 
   <p><b>Database & Cloud</b></p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,supabase,firebase,mongodb,cloudflare,azure,vercel,nginx,heroku&perline=10" alt="Database and Cloud" />
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,redis,supabase,firebase,vercel,cloudflare,wordpress&perline=8" alt="Database and Cloud" />
 
-  <p><b>Tools & Creative</b></p>
-  <img src="https://skillicons.dev/icons?i=vscode,linux,powershell,git,docker,arduino,ps,pr,ae&perline=9" alt="Tools and Creative" />
+  <p><b>Infrastructure & Tools</b></p>
+  <img src="https://skillicons.dev/icons?i=linux,bash,docker,git,vscode&perline=5" alt="Infrastructure and Tools" />
 </div>
 
 ---
