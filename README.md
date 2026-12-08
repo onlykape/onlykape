@@ -1,5 +1,5 @@
 <div align="center">
-  <img height="200" src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3eTl1cWpsMXBmYmkweXA1bXA2am1rcXdlMTR3MHNrcHYza3c2cm9ydSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/yBv1LrKkWDmU08iOJ8/giphy.gif" alt="Cat GIF" />
+  <img height="200" src="./assets/cat.gif" alt="Cat GIF" />
 </div>
 
 <div align="center">
@@ -40,15 +40,6 @@
 - 🛠️ Comfortable across **TypeScript, Python, PHP, Go**, and modern frontend/backend stacks.
 - ⚡ Focused on clean architecture, fast automation pipelines, and reliable self-hosted infrastructure.
 - 📫 Reach me at **krish@wire.my.id** or via WhatsApp/Discord above.
-
----
-
-## 🚀 Featured Projects
-
-| Project | Description | Stack | Link |
-| :--- | :--- | :--- | :--- |
-| **Cilukbot Platform** | Multi-platform bot ecosystem & web dashboard for automation, downloads, and community tools. | TypeScript, React, Node.js, PostgreSQL | [Live App](https://cilukbot.dpdns.org/) |
-| **RTXZY-MD** | Multi-device WhatsApp automation bot with modular command handlers and media tools. | JavaScript, Node.js, Baileys | [GitHub Repo](https://github.com/onlykape/RTXZY-MD) |
 
 ---
 
